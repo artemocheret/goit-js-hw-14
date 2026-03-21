@@ -155,7 +155,8 @@ const users = [
 ];
 
 const getUsersWithGender = (users, gender) => {
-  return users.filter((user) => user.gender === gender)
+  const filteredUsers =  users.filter((user) => user.gender === gender)
+  return filteredUsers.map((user) => user.name);
 };
 
-console.log(getUsersWithGender(users, "male"))
+console.log(getUsersWithGender(users, "male"));
